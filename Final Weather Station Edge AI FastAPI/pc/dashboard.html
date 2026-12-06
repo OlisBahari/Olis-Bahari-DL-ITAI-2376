@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESP32-S3 Weather Station</title>
+<style>
+body { font: 1rem system-ui, sans-serif; color: #172c35; background: #eef5f5;
+       max-width: 48rem; margin: 3rem auto; padding: 0 1rem; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+section { background: white; border: 1px solid #b9cece; border-radius: .6rem; padding: 1rem; }
+h2 { margin-top: 0; } dt { font-weight: 600; } dd { margin: .2rem 0 .8rem; }
+</style>
+<h1>ESP32-S3 Weather Station</h1>
+<p id="status" role="status">Connecting…</p>
+<main>
+  <section id="DHT22"><h2>DHT22 · GPIO-1</h2><dl><dt>Temperature</dt><dd>—</dd>
+    <dt>Humidity</dt><dd>—</dd></dl><p class="error"></p></section>
+</main>
+<p><a href="/api/history">View recent SQLite records (JSON)</a></p>
+<script>
+async function refresh() {
+  const status = document.querySelector('#status');
+  try {
+    const response = await fetch('/api/latest', {cache: 'no-store'});
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    const sample = await response.json();
+    const received = sample.received_utc
+      ? ' · Received ' + new Date(sample.received_utc).toLocaleTimeString()
+      : '';
+    const message = sample.message + received;
+    if (status.textContent !== message) status.textContent = message;
+    for (const card of document.querySelectorAll('section[id]')) {
+      const reading = sample.sensors?.[card.id];
+      const [temp, humidity] = card.querySelectorAll('dd');
+      temp.textContent = reading?.temperature_c == null ? '—'
+        : reading.temperature_c + ' °C / ' + reading.temperature_f + ' °F';
+      humidity.textContent = reading?.humidity_pct == null ? '—' : reading.humidity_pct + '%';
+      card.querySelector('.error').textContent = reading?.error || '';
+    }
+  } catch (error) {
+    console.error(error);
+    status.textContent = 'Dashboard connection lost. Displayed readings may be stale.';
+  } finally {
+    setTimeout(refresh, 2000);
+  }
+}
+refresh();
+</script>
+</html>
