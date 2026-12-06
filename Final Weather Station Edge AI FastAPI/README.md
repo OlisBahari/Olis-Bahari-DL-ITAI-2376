@@ -7,9 +7,6 @@ service on the PC polls the board, stores each unique sample in SQLite, and
 displays both sensors in a browser. SQLite records the PC's first receipt time
 in UTC. Separate sensor errors let the other sensor keep reporting.
 
-https://github.com/OlisBahari/Olis-Bahari-DL-ITAI-2376/blob/main/Final%20Weather%20Station%20Edge%20AI%20FastAPI/Picture/PC%20ESP32%20Weather%20Station.jpg
-
-
 ## 1. Wire the sensors with the board unplugged
 
 Use the GPIO labels, which may differ from physical header positions.
