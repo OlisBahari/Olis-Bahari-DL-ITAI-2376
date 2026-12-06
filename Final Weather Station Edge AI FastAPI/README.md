@@ -2,10 +2,12 @@
 
 # DHT11 + DHT22 Weather Station
 
-The ESP32-S3 runs MicroPython and takes a sample every five seconds. A FastAPI
+The ESP32-S3 runs MicroPython and samples every five seconds. A FastAPI
 service on the PC polls the board, stores each unique sample in SQLite, and
 displays both sensors in a browser. SQLite records the PC's first receipt time
-in UTC. Separate sensor errors let the other sensor continue to report.
+in UTC. Separate sensor errors let the other sensor keep reporting.
+
+
 
 ## 1. Wire the sensors with the board unplugged
 
