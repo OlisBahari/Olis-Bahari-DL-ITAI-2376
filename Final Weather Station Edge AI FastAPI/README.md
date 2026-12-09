@@ -13,7 +13,6 @@ Use the GPIO labels, which may differ from physical header positions.
 
 | Sensor | VCC | Data | Ground |
 | --- | --- | --- | --- |
-| DHT11 | 3V3 | GPIO1 | GND |
 | DHT22 | 3V3 | GPIO2 | GND |
 
 Follow the labels on your sensor modules. For a bare sensor, check its pinout
