@@ -13,4 +13,8 @@ based on his resume and job application contest.
 
 [Final Weather Station Edge AI Dense Modeling]
 
-[
+[Final Weather Station Edge AI FastAPI]
+
+[Grade]
+
+
