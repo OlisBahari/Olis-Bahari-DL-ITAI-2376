@@ -1,6 +1,6 @@
 
 
-# DHT11 + DHT22 Weather Station
+# DHT22 Weather Station
 
 The ESP32-S3 runs MicroPython and samples every five seconds. A FastAPI
 service on the PC polls the board, stores each unique sample in SQLite, and
