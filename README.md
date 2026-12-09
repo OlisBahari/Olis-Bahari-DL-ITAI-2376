@@ -16,6 +16,7 @@ based on his resume and job application contest.
 [Final Weather Station Edge AI FastAPI]
 
 [Grade]
+The grade is in Excel, but it will be in PDF format later on.
 
 [Hardware]
 
