@@ -10,3 +10,7 @@ It covers all assignments we did as a team.
 [Final HR Recruitment]
 It is my final project for this course and covers how to use AI tools to select an applicant for an interview
 based on his resume and job application contest.
+
+[Final Weather Station Edge AI Dense Modeling]
+
+[
