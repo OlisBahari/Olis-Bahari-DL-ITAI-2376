@@ -1,8 +1,12 @@
 This is the ITAI-2376 AI Deep Learning Course at Houston City College (HCC).
 The instructor is Mr. Rao.
 
-We have the following Folder on the root of this folder or the course.
+We have the following folders at the root of this course folder.
 
 [Assignment] Folder
 It covers all assignments we did as a team.
 
+
+[Final HR Recruitment]
+It is my final project for this course and covers how to use AI tools to select an applicant for an interview
+based on his resume and job application contest.
