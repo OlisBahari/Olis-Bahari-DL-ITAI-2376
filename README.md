@@ -17,4 +17,8 @@ based on his resume and job application contest.
 
 [Grade]
 
+[Hardware]
 
+[Lab]
+
+[Midterm]
