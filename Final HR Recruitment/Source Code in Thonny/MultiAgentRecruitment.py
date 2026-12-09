@@ -10,7 +10,7 @@
 # Student.......: Olis Bahari
 # Version.......: V4.0
 # Date Written..: 11/14/2026
-# Date Modified.: 11/30/2026
+# Date Modified.: 12/09/2026
 # Documentation.: See Design Document
 #
 
@@ -31,8 +31,8 @@ RESUME_DIR = BASE_DIR / "Resume"
 JOB_FILE = JOB_DIR / "job_description.pdf"
 OUTPUT_FILE = BASE_DIR / "candidate_results.json"
 
-JOB_URL = "https://raw.githubusercontent.com/OlisBahari/Olis-Bahari-DL-ITAI-2376/main/Final/JobDescription/job_description.pdf"
-RESUME_URL = "https://api.github.com/repos/OlisBahari/Olis-Bahari-DL-ITAI-2376/contents/Final/Resume?ref=main"
+JOB_URL = "https://raw.githubusercontent.com/OlisBahari/Olis-Bahari-DL-ITAI-2376/main/Final%20HR%20Recruitment/JobDescription/job_description.pdf"
+RESUME_URL = "https://api.github.com/repos/OlisBahari/Olis-Bahari-DL-ITAI-2376/contents/Final%20HR%20Recruitment/Resume?ref=main"
 
 # Global Constant
 TRESHOLD_SCORE=80
